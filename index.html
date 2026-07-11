@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>POS Billing System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1 id="mainheading">Retail Billing System</h1>
+
+    <div class="container">
+      <div class="card">
+        <h2>Add to Cart</h2>
+
+        <div class="product-group">
+          <div>
+            <label for="product-filter">Product Description</label>
+            <input type="text" id="product-filter" name="product-filter" placeholder="Enter Product Id..." required />
+          </div>
+          <div>
+            <label for="product-price">Product Price</label>
+            <input type="number" id="product-price" name="product-price" />
+          </div>
+          <div>
+            <label for="product-qty">Product Quantity</label>
+            <input type="number" id="product-qty" name="product-qty" />
+          </div>
+          <div>
+            <button type="submit" id="addtocart">Add to Cart</button>
+          </div>
+        </div>
+
+        <h2>Cart Items</h2>
+        <div class="cart-items">
+          <table>
+            <thead>
+              <tr>
+                <th>Product-Description</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Total</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="cart-items-body"></tbody>
+          </table>
+        </div>
+
+        <div class="card">
+          <h2>Bill Summary</h2>
+          <div class="billsummary">
+            <div class="summyrow">Total Items : <span id="totalitems">0</span></div>
+            <div class="summyrow">Sub Total : <span id="subtotal">0.00</span></div>
+            <div class="summyrow">GST : <span id="gst">0.00</span></div>
+            <div class="summyrow">Grand Total : <span id="grandtotal">0</span></div>
+          </div>
+        </div>
+
+        <div class="invoice-buttons">
+          <button id="invoiceBtn">Generate Invoice</button>
+          <button id="historyBtn">Invoice History</button>
+        </div>
+
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
